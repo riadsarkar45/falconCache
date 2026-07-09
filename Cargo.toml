@@ -1,0 +1,20 @@
+[workspace]
+resolver = "2"
+
+members = [
+    "crates/falconcache-cli",
+    "crates/falconcache-commands",
+    "crates/falconcache-config",
+    "crates/falconcache-core",
+    "crates/falconcache-protocol",
+    "crates/falconcache-server",
+    "crates/falconcache-storage",
+]
+
+[workspace.dependencies]
+tokio = { version = "1", features = ["full"] }
+bytes = "1"
+thiserror = "2"
+anyhow = "1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["fmt"] }

@@ -1,0 +1,17 @@
+[package]
+name = "falconcache-server"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+bytes.workspace = true
+
+falconcache-core = { path = "../falconcache-core" }
+falconcache-storage = { path = "../falconcache-storage" }
+falconcache-protocol = { path = "../falconcache-protocol" }
+falconcache-commands = { path = "../falconcache-commands" }
+falconcache-config = { path = "../falconcache-config" }
